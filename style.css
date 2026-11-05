@@ -10,9 +10,9 @@
   --line: rgba(237, 234, 228, 0.13);
   --ember: #ff5a36;
 
-  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --body: "Source Serif 4", Georgia, serif;
-  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body: Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --pad: clamp(1.25rem, 4.5vw, 4.5rem);
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -141,7 +141,6 @@ p { margin: 0; }
   font-family: var(--display);
   font-weight: 700;
   font-size: 0.95rem;
-  font-variation-settings: "wdth" 112;
   letter-spacing: 0.01em;
   text-decoration: none;
   transition: color 200ms ease;
@@ -152,8 +151,9 @@ p { margin: 0; }
 .top nav {
   display: flex;
   gap: clamp(0.9rem, 2.6vw, 2rem);
-  font-family: var(--mono);
-  font-size: 0.76rem;
+  font-family: var(--display);
+  font-size: 0.8rem;
+  letter-spacing: 0.005em;
   color: var(--dim);
 }
 
@@ -256,10 +256,9 @@ p { margin: 0; }
   margin: 1.4rem 0 0;
   font-family: var(--display);
   font-weight: 700;
-  font-variation-settings: "wdth" 120;
   font-size: clamp(3.4rem, 12.6vw, 10.5rem);
   line-height: 0.84;
-  letter-spacing: -0.042em;
+  letter-spacing: -0.045em;
 }
 
 .mask {
@@ -274,12 +273,12 @@ p { margin: 0; }
 
 .tick {
   display: inline-block;
-  width: 0.088em;
-  height: 0.088em;
-  margin-left: 0.05em;
+  width: 0.075em;
+  height: 0.075em;
+  margin-left: 0.02em;
   border-radius: 50%;
   background: var(--ember);
-  vertical-align: 0.04em;
+  vertical-align: 0.03em;
   animation: blink 4.5s ease-in-out infinite;
 }
 
@@ -316,8 +315,8 @@ p { margin: 0; }
   border-radius: 999px;
   background: var(--fg);
   color: var(--bg);
-  font-family: var(--mono);
-  font-size: 0.76rem;
+  font-family: var(--display);
+  font-size: 0.8rem;
   text-decoration: none;
   white-space: nowrap;
   transition: background 260ms var(--ease), color 260ms var(--ease), border-color 260ms var(--ease), transform 260ms var(--ease);
@@ -355,8 +354,8 @@ p { margin: 0; }
 }
 
 .track span {
-  font-family: var(--mono);
-  font-size: 0.74rem;
+  font-family: var(--display);
+  font-size: 0.8rem;
   color: #8f959b;
   display: inline-flex;
   align-items: center;
@@ -397,7 +396,6 @@ h2 {
   padding-bottom: 0.7rem;
   font-family: var(--display);
   font-weight: 600;
-  font-variation-settings: "wdth" 106;
   font-size: clamp(1.4rem, 2.4vw, 1.85rem);
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -434,7 +432,6 @@ h3 {
   margin: 0;
   font-family: var(--display);
   font-weight: 600;
-  font-variation-settings: "wdth" 100;
   font-size: 1.2rem;
   letter-spacing: -0.012em;
   line-height: 1.32;
@@ -515,8 +512,8 @@ h3 {
   justify-content: flex-end;
   justify-self: end;
   padding-top: 0.15rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-family: var(--display);
+  font-size: 0.78rem;
 }
 
 .p-go a {
@@ -620,8 +617,8 @@ h3 {
 }
 
 .toolkit dt {
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-family: var(--display);
+  font-size: 0.76rem;
   color: var(--dim);
   padding-top: 0.22rem;
 }
@@ -641,7 +638,6 @@ h3 {
   margin-top: 0.5rem;
   font-family: var(--display);
   font-weight: 600;
-  font-variation-settings: "wdth" 110;
   font-size: clamp(1.7rem, 6.4vw, 4.4rem);
   letter-spacing: -0.035em;
   line-height: 1.1;
@@ -664,8 +660,8 @@ h3 {
   flex-wrap: wrap;
   gap: 0.5rem 1.75rem;
   margin-top: 1.75rem;
-  font-family: var(--mono);
-  font-size: 0.76rem;
+  font-family: var(--display);
+  font-size: 0.8rem;
 }
 
 .links a {
@@ -689,8 +685,8 @@ footer {
   margin-inline: auto;
   padding: 1.4rem var(--pad) 2.2rem;
   border-top: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 0.7rem;
+  font-family: var(--display);
+  font-size: 0.75rem;
   color: var(--dim);
 }
 
