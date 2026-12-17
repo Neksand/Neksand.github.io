@@ -19,6 +19,10 @@ defaults:
     values:
       layout: post
 
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
 exclude:
   - BLOG.md
   - README.md
