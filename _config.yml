@@ -1,0 +1,24 @@
+title: Nurassyl Mussainov
+description: Backend and systems software in Rust, Python and C++.
+url: "https://neksand.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Posts go live as soon as they are pushed, even if their date is ahead of UTC.
+future: true
+permalink: /blog/:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - BLOG.md
+  - README.md
